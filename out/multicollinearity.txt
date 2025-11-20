@@ -1,0 +1,16 @@
+Multicollinearity Analysis
+============================================================
+
+✅ No high multicollinearity detected (all correlations < 0.8)
+
+============================================================
+
+Full Correlation Matrix:
+
+                          age       bmi  HbA1c_level  blood_glucose_level  hypertension  heart_disease
+age                  1.000000  0.349188     0.107399             0.111254      0.258624       0.239178
+bmi                  0.349188  1.000000     0.083723             0.092681      0.150856       0.062385
+HbA1c_level          0.107399  0.083723     1.000000             0.170053      0.078212       0.067228
+blood_glucose_level  0.111254  0.092681     0.170053             1.000000      0.080596       0.070988
+hypertension         0.258624  0.150856     0.078212             0.080596      1.000000       0.118934
+heart_disease        0.239178  0.062385     0.067228             0.070988      0.118934       1.000000

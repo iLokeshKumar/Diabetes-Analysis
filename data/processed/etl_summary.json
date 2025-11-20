@@ -1,0 +1,21 @@
+{
+  "total_raw_records": 100000,
+  "valid_records": 99981,
+  "invalid_records": 19,
+  "final_records": 96127,
+  "training_records": 67288,
+  "validation_records": 9613,
+  "test_records": 19226,
+  "diabetes_prevalence": 0.08817501846515548,
+  "features": [
+    "gender",
+    "age",
+    "hypertension",
+    "heart_disease",
+    "smoking_history",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level",
+    "diabetes"
+  ]
+}

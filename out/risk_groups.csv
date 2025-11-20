@@ -1,0 +1,7 @@
+Cohort,Condition,N,Diabetes %
+Elderly,age ≥ 60,0,
+Overweight,BMI ≥ 30,0,
+Hypertension,hypertension = 1,5195,27.776708373435998
+Heart Disease,heart_disease = 1,2775,32.108108108108105
+High Glucose,blood_glucose_level ≥ 180,0,
+Smokers,"smoking_history ∈ {current, ever, former}",15768,13.318112633181126
